@@ -1,3 +1,7 @@
+> **📢 新版已迁移：格知 AI · Excel 智能工作台 → https://excelai-x4gfnz3p.manus.space**
+>
+> 本仓库保留作为代码与更新记录存档；最新在线版请访问上方新链接。
+>
 # AI Excel 助手 (AI Excel Assistant) · 零公式智能表格清洗与工作流工具
 
 <p align="center">
